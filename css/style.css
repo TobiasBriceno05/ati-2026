@@ -36,6 +36,7 @@ nav {
     font-weight: 700;
     color: var(--main-color);
     letter-spacing: 0.5px;
+    text-decoration: none;
 }
 
 .brand span {
@@ -120,6 +121,7 @@ footer {
     display: flex;
     flex-direction: column;
     border-bottom: 6px solid var(--main-color);
+    text-decoration: none;
 }
 
 .student-card img {
