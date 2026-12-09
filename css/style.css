@@ -122,6 +122,12 @@ footer {
     flex-direction: column;
     border-bottom: 6px solid var(--main-color);
     text-decoration: none;
+    transition: transform 0.25s ease, border-bottom-color 0.25s ease;
+}
+
+.student-card:hover {
+    transform: scale(1.03) rotate(1.5deg);
+    border-bottom-color: var(--accent-color);
 }
 
 .student-card img {
