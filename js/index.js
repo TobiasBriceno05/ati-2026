@@ -12,6 +12,19 @@ document.addEventListener("DOMContentLoaded", () => {
         brandEl.href = `./index.html?lang=${lang}`;
     }
 
+    const navEl = document.querySelector("header nav");
+    const menuIcon = document.querySelector(".menu-icon");
+    if (menuIcon && navEl) {
+        menuIcon.addEventListener("click", () => {
+            navEl.classList.toggle("menu-open");
+        });
+    }
+
+    const userLink = document.querySelector(".user-link");
+    if (userLink) {
+        userLink.href = `./profile.html?ci=31307238&lang=${lang}`;
+    }
+
     const searchForm = document.querySelector(".search-form");
     const searchInput = document.querySelector(".search-form input");
     const gridEl = document.querySelector(".students-grid");
