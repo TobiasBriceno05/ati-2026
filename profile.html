@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title"></title>
+    <link rel="icon" href="./icon/cropped-logonuevo-32x32.png" sizes="32x32">
+    <link rel="icon" href="./icon/cropped-logonuevo-192x192.png" sizes="192x192">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="brand" href="./index.html" id="nav-brand"></a>
+            <form class="search-form" action="#" method="get">
+                <input type="text" id="search-input" placeholder="">
+                <button type="submit" id="search-btn"></button>
+            </form>
+            <img class="user-icon" src="./icon/userIcon.svg" alt="Usuario">
+            <img class="menu-icon" src="./icon/menuIcon.svg" alt="Menú">
+        </nav>
+    </header>
+
+    <section class="profile-section">
+        <div class="profile-card">
+            <div class="profile-photo-wrapper">
+                <picture>
+                    <source id="profile-source-big" media="(min-width: 769px)" srcset="">
+                    <img class="profile-photo" id="profile-photo" src="" alt="">
+                </picture>
+                <div class="color-bar" id="color-bar"></div>
+            </div>
+            <div class="profile-info">
+                <h1 class="profile-name" id="profile-name"></h1>
+                <p class="profile-bio" id="profile-bio"></p>
+                <ul class="profile-details">
+                    <li>
+                        <span class="detail-label" id="label-color"></span>
+                        <span class="detail-value" id="value-color"></span>
+                    </li>
+                    <li>
+                        <span class="detail-label" id="label-book"></span>
+                        <span class="detail-value" id="value-book"></span>
+                    </li>
+                    <li>
+                        <span class="detail-label" id="label-music"></span>
+                        <span class="detail-value" id="value-music"></span>
+                    </li>
+                    <li>
+                        <span class="detail-label" id="label-video-game"></span>
+                        <span class="detail-value" id="value-video-game"></span>
+                    </li>
+                    <li>
+                        <span class="detail-label" id="label-language"></span>
+                        <span class="detail-value" id="value-language"></span>
+                    </li>
+                </ul>
+                <p class="profile-contact" id="profile-contact"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="page-footer"></footer>
+</body>
+</html>
