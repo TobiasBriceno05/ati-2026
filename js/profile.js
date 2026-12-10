@@ -12,6 +12,16 @@ document.addEventListener("DOMContentLoaded", () => {
         brandEl.href = `./index.html?lang=${lang}`;
     }
 
+    const searchForm = document.querySelector(".search-form");
+    const searchInputEl = document.getElementById("search-input");
+    if (searchForm) {
+        searchForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const query = searchInputEl ? searchInputEl.value.trim() : "";
+            window.location.href = `./index.html?q=${encodeURIComponent(query)}&lang=${lang}`;
+        });
+    }
+
     const configScript = document.createElement("script");
     configScript.src = `./conf/config${lang}.json`;
     configScript.onload = () => {
