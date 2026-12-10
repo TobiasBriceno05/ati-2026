@@ -1,0 +1,14 @@
+const profile = {
+	"name": "Tobías Briceño",
+	"description": "Soy estudiante de Licenciatura en Computación en la Facultad de Ciencias de la Universidad Central de Venezuela (UCV), actualmente cursando el quinto semestre de la carrera. Me apasiona el desarrollo web, las bases de datos y la automatización con inteligencia artificial.",
+	"color": "Verde Lima",
+	"book": ["Los Juegos del Hambre - Suzanne Collins"],
+	"music": ["Pop / R&B Alternativo"],
+	"video_game": ["Call of Duty: Black Ops 3 Zombies"],
+	"language": ["C", "C++", "Python", "SQL", "JavaScript", "TypeScript"],
+	"email": "bricenomtobias@gmail.com",
+	"ci": "31307238",
+	"gender": "masculino",
+	"birth_date": "05/11/2005",
+	"image_ext": ".jpg"
+}
